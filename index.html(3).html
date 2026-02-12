@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Revathy | Financial Accountant</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--gold:#f59e0b;
+--rose:#ec4899;
+--glass:rgba(255,255,255,0.14);
+--dark:#020617;
+--darkcard:rgba(15,23,42,0.75);
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins}
+body{
+background:linear-gradient(120deg,#fff7ed,#fde68a,#fce7f3,#ede9fe);
+background-size:400% 400%;
+animation:bg 18s infinite;
+overflow:hidden;
+}
+body.dark{background:var(--dark);color:#e5e7eb}
+@keyframes bg{0%{background-position:0%}50%{background-position:100%}100%{background-position:0%}}
+
+.container{height:100vh;overflow-y:auto;scroll-snap-type:y mandatory}
+.slide{height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;scroll-snap-align:start}
+
+.card{
+width:92%;max-width:1100px;
+background:var(--glass);
+backdrop-filter:blur(22px);
+border-radius:26px;
+padding:42px;
+box-shadow:0 25px 80px rgba(0,0,0,0.25);
+animation:fade 1.2s;
+}
+body.dark .card{background:var(--darkcard)}
+@keyframes fade{from{opacity:0;transform:translateY(40px)}to{opacity:1}}
+
+.hero{text-align:center}
+.hero-name{
+font-size:48px;font-weight:700;
+background:linear-gradient(90deg,var(--gold),var(--rose));
+-webkit-background-clip:text;color:transparent
+}
+h1{
+font-size:32px;margin-bottom:14px;
+background:linear-gradient(90deg,var(--gold),var(--rose));
+-webkit-background-clip:text;color:transparent
+}
+p,li{line-height:1.8}
+ul{padding-left:18px;margin-top:10px}
+
+.controls{position:fixed;top:18px;right:20px;display:flex;gap:10px}
+.btn{
+border:none;padding:10px 18px;border-radius:12px;
+background:linear-gradient(90deg,var(--gold),var(--rose));
+color:#fff;cursor:pointer;font-size:13px
+}
+
+/* KPI */
+.kpi{display:flex;gap:18px;margin-top:18px}
+.kpi-box{
+flex:1;text-align:center;padding:18px;border-radius:14px;
+background:rgba(255,255,255,0.08)
+}
+.kpi-num{font-size:28px;font-weight:700;color:var(--gold)}
+
+/* Chart */
+.chart{display:flex;align-items:flex-end;height:240px;gap:12px;margin-top:20px}
+.bar{flex:1;border-radius:8px;background:linear-gradient(var(--gold),var(--rose));height:0;animation:grow 2s ease forwards}
+.bar:nth-child(1){animation-delay:0.2s;height:45%}
+.bar:nth-child(2){animation-delay:0.4s;height:60%}
+.bar:nth-child(3){animation-delay:0.6s;height:80%}
+.bar:nth-child(4){animation-delay:0.8s;height:95%}
+.bar:nth-child(5){animation-delay:1s;height:70%}
+@keyframes grow{from{height:0}}
+
+#particles{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1}
+
+.edit-note{font-size:12px;opacity:0.6;margin-top:10px}
+</style>
+</head>
+
+<body>
+<canvas id="particles"></canvas>
+
+<div class="controls">
+<button class="btn" onclick="toggleDark()">🌙 Mode</button>
+<button class="btn" onclick="downloadResume()">📄 Resume</button>
+</div>
+
+<div class="container">
+
+<!-- HERO -->
+<section class="slide"><div class="card hero">
+<div class="hero-name">Revathy</div>
+<p><b>Senior Financial Accountant • Compliance Specialist • Finance Analyst</b></p>
+<p>Delivering accurate reporting, automation, financial control, and strategic insight for business growth.</p>
+<p>Email: revathy05kj@gmail.com</p>
+
+<div class="kpi">
+<div class="kpi-box"><div class="kpi-num">99.9%</div>Accuracy</div>
+<div class="kpi-box"><div class="kpi-num">100%</div>Compliance</div>
+<div class="kpi-box"><div class="kpi-num">40%</div>Faster Closing</div>
+</div>
+</div></section>
+
+<!-- EXPERIENCE -->
+<section class="slide"><div class="card">
+<h1>Professional Experience</h1>
+
+<p><b>Financial Accountant — Gove</b><br>
+May 6, 2022 – Present</p>
+
+<ul>
+<li>Managing complete accounting cycle including GL, journal posting, and month-end close.</li>
+<li>Preparing monthly and annual financial statements with variance analysis.</li>
+<li>Handling GST, TDS, and statutory compliance with 100% accuracy.</li>
+<li>Performing bank, vendor, and ledger reconciliation.</li>
+<li>Supporting audits and maintaining financial documentation.</li>
+<li>Automating financial reporting and improving efficiency.</li>
+<li>Improving financial transparency and reporting structure.</li>
+</ul>
+
+<p><b>Impact:</b> Reduced closing cycle, improved reporting accuracy, and strengthened compliance controls.</p>
+</div></section>
+
+<!-- EDUCATION -->
+<section class="slide"><div class="card">
+<h1>Education</h1>
+<ul>
+<li>Bachelor's Degree in Commerce / Accounting</li>
+<li>Specialization in Finance & Accounting</li>
+</ul>
+</div></section>
+
+<!-- SKILLS -->
+<section class="slide"><div class="card">
+<h1>Core Skills</h1>
+<ul>
+<li>Financial Reporting & Analysis</li>
+<li>General Ledger & Reconciliation</li>
+<li>Taxation & Compliance</li>
+<li>Financial Forecasting & Budgeting</li>
+<li>Risk Control & Financial Planning</li>
+</ul>
+</div></section>
+
+<!-- TOOLS -->
+<section class="slide"><div class="card">
+<h1>Tools & Technology</h1>
+<ul>
+<li>Advanced Excel & Financial Modeling</li>
+<li>Tally / ERP Systems</li>
+<li>Power BI Dashboards</li>
+<li>Automation & Reporting Tools</li>
+</ul>
+</div></section>
+
+<!-- PROJECTS -->
+<section class="slide"><div class="card">
+<h1>Key Finance Projects</h1>
+<ul>
+<li>Financial Dashboard Automation</li>
+<li>Budget Forecast Model</li>
+<li>Cost Reduction Analysis</li>
+<li>Reporting Automation & Process Improvement</li>
+</ul>
+</div></section>
+
+<!-- GROWTH -->
+<<section class="slide"><div class="card">
+<h1>Financial Growth</h1>
+<div class="chart"><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div></div>
+</div></section>
+
+<!-- CONTACT -->
+<section class="slide"><div class="card">
+<h1>Contact</h1>
+<p><b>Name:</b> Revathy</p>
+<p><b>Email:</b> revathy05kj@gmail.com</p>
+<p><b>Role:</b> Financial Accountant</p>
+</div></section>
+
+</div>
+
+<script>
+function toggleDark(){document.body.classList.toggle('dark')}
+function downloadResume(){const a=document.createElement('a');a.href='resume.pdf';a.download='Revathy_Resume.pdf';a.click()}
+
+const c=document.getElementById("particles"),x=c.getContext("2d");
+c.width=window.innerWidth;c.height=window.innerHeight;
+let p=[];for(let i=0;i<90;i++)p.push({x:Math.random()*c.width,y:Math.random()*c.height,r:Math.random()*2,d:Math.random()});
+function draw(){x.clearRect(0,0,c.width,c.height);x.fillStyle="rgba(245,158,11,0.3)";
+p.forEach(a=>{x.beginPath();x.arc(a.x,a.y,a.r,0,6.28);x.fill();a.y+=a.d;if(a.y>c.height)a.y=0});
+requestAnimationFrame(draw)}draw();
+</script>
+</body>
+</html>
